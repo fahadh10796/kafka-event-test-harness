@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+# Robot Framework output
+log.html
+report.html
+output.xml
+# Local env / secrets
+.env
+
+# Generated demo / report output
+output/
+.DS_Store

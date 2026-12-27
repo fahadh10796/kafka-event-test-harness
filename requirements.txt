@@ -1,0 +1,6 @@
+# No dependencies: the in-memory demo and tests use only the Python
+# standard library (queue, sqlite3, threading, unittest).
+#
+# Optional extras, installed only if you use them:
+#   pip install robotframework        # Robot Framework tests
+#   pip install -r requirements-kafka.txt   # real Kafka mode

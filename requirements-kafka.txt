@@ -1,0 +1,3 @@
+# Only needed for real-Kafka mode (docker-compose.yml).
+# The default in-memory mode needs nothing beyond the stdlib.
+kafka-python>=2.0.2
